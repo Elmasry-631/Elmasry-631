@@ -639,6 +639,125 @@ mindmap
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- ▓▓▓  FEATURED CASE STUDIES  ▓▓▓                                             -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+## ⭐ Featured Case Studies
+
+<table>
+<tr>
+<td width="34%" valign="top">
+
+### 🏛️ Mohammed Bin Ahmed Al-Jumaih Foundation
+#### *Non-Profit Excellence*
+
+<img src="https://img.shields.io/badge/Saudi_Arabia-SA-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Non_Profit-Foundation-2563EB?style=flat-square"/>
+
+**Challenge**
+Foundation needed comprehensive system to manage donations, volunteers and finances with full transparency.
+
+**Delivered**
+- ✅ Donation tracking portal + receipts
+- ✅ Volunteer management + scheduling
+- ✅ Financial dashboard for stakeholders
+- ✅ Multi-department workflow automation
+- ✅ Bilingual AR/EN interface
+- ✅ Zakat calculation integration
+
+</td>
+<td width="33%" valign="top">
+
+### 📚 Adlas Libraries
+#### *Retail Innovation*
+
+<img src="https://img.shields.io/badge/Saudi_Arabia-SA-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Retail-Libraries-9333EA?style=flat-square"/>
+
+**Challenge**
+Multi-branch network with poor inventory accuracy and no real-time stock visibility.
+
+**Delivered**
+- ✅ Centralized multi-branch inventory
+- ✅ Advanced POS + barcode scanning
+- ✅ Supplier procurement automation
+- ✅ Customer loyalty integration
+- ✅ Real-time stock sync
+- ✅ Auto reorder-point alerts
+
+</td>
+<td width="33%" valign="top">
+
+### 🏭 Royal Star Plastic Industry
+#### *Manufacturing Power*
+
+<img src="https://img.shields.io/badge/Egypt-EG-EAB308?style=flat-square"/>
+<img src="https://img.shields.io/badge/Manufacturing-Plastic-F97316?style=flat-square"/>
+
+**Challenge**
+Factory needed full production control from raw material to finished goods with accurate costing.
+
+**Delivered**
+- ✅ Production planning & scheduling
+- ✅ Quality control checkpoints
+- ✅ BOM management
+- ✅ Raw material tracking
+- ✅ Automated cost per unit
+- ✅ Work-center efficiency
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- ▓▓▓  COMPLETE PORTFOLIO  ▓▓▓                                                -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+<details>
+<summary><b>📋 &nbsp; View Full Portfolio — 54 Client Deliveries &nbsp; (click to expand)</b></summary>
+<br/>
+
+| # | Client | Industry | 🌍 | # | Client | Industry | 🌍 |
+|:--|:-------|:---------|:--:|:--|:-------|:---------|:--:|
+| 01 | Flexible Service Contracting | 🏗️ Construction | SA | 28 | Grove Restaurant | 🍽️ Food | SA |
+| 02 | Monish | 🍽️ Food | SA | 29 | Palazzo Ballroom | 🎭 Hospitality | SA |
+| 03 | Dam Construction LLC | 🏗️ Construction | AE | 30 | Holy Restaurant | 🍽️ Food | SA |
+| 04 | Protect Ever | 🏥 Healthcare | EG | 31 | Saud Al-Turaif Est. | 🏗️ Construction | SA |
+| 05 | House Covers Industries | 🏠 Home | EG | 32 | Islamic Bank Restaurant | 🍽️ Food | SA |
+| 06 | Bonanza RAK | ⛽ Petroleum | AE | 33 | Al Muttahida Cotton | 🏭 Manufacturing | SA |
+| 07 | ILaw | ⚖️ Legal | AE | 34 | Al Najmah Restaurant | 🍽️ Food | SA |
+| 08 | Rose Palace | 🎭 Hospitality | SA | 35 | Ashal Hujuzat | 🎭 Hospitality | SA |
+| 09 | Kholoud Al-Saadawi Factory | 🏭 Manufacturing | SA | 36 | Titan X | ⚽ Sports | QA |
+| 10 | The Qaed Quality Leader | ⚖️ Legal | SA | 37 | Advanced Care | 🏥 Healthcare | QA |
+| 11 | Galal Rahem Elmaghraby | 🍽️ Food | SA | 38 | Al Zhbya International | 👗 Fashion | QA |
+| 12 | Neo Ship | 💻 Technology | QA | 39 | Amber | 🛒 Retail | QA |
+| 13 | Romeya Marketing | 👗 Fashion | QA | 40 | Golden Market | 🛒 Retail | EG |
+| 14 | Perla | 🛒 Retail | QA | 41 | Pure Supplies | 🛒 Retail | EG |
+| 15 | Qatar Modern Tyres | 🏭 Manufacturing | QA | 42 | Chicken I Land | 🍽️ Food | EG |
+| 16 | Dalton | 🛒 Retail | EG | 43 | TOYOU Company | 💰 Finance | EG |
+| 17 | Royal Star Plastic | 🏭 Manufacturing | EG | 44 | Vera Fashion | 👗 Fashion | IQ |
+| 18 | Hummer Furniture Factory | 🏭 Manufacturing | EG | 45 | Innovadigits | 💻 Technology | EG |
+| 19 | Qasr Almariyah | 🏨 Real Estate | IQ | 46 | Diamond Supply | 🛒 Retail | SA |
+| 20 | Trie Oxygen | 🏭 Manufacturing | AE | 47 | Mid Core Farma | 💊 Pharma | EG |
+| 21 | Soltan Elabtekar | 🛒 Retail | EG | 48 | Reach World | 🏨 Real Estate | JO |
+| 22 | Traid Paint | ⛽ Petroleum | EG | 49 | Sarwa Life | 🛡️ Insurance | EG |
+| 23 | Magawish Petroleum | ⛽ Petroleum | EG | 50 | Sarwa Insurance | 🛡️ Insurance | EG |
+| 24 | Haitara | 🏗️ Construction | QA | 51 | Katra | 🏭 Manufacturing | SA |
+| 25 | Alaz Food Industry | 🍽️ Food | EG | 52 | Al-Tawreed Al-Masi | 🛒 Retail | SA |
+| 26 | Izdehar | ⛽ Petroleum | SA | 53 | **Al-Jumaih Foundation** | 🏛️ Non-Profit | SA |
+| 27 | Panda Retail | 🛒 Retail | EG | 54 | **Adlas Libraries** | 📚 Libraries | SA |
+
+</details>
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- ▓▓▓  FEATURED PROJECTS  ▓▓▓                                                 -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
